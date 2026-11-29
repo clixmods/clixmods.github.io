@@ -158,5 +158,16 @@
     "categories": [
       "backend"
     ]
+  },
+  {
+    "key": "lang_rust",
+    "icon": "🦀",
+    "iconPath": "/images/technologies/Rust.svg",
+    "color": "#DEA584",
+    "displayedInPortfolio": false,
+    "experience": 0.1,
+    "categories": [
+      "backend"
+    ]
   }
 ]
