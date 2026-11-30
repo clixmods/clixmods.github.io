@@ -284,6 +284,10 @@ button { background: none; border: 0; cursor: pointer; }
   gap: 10px;
   p { display: contents; }
   img { width: 100%; height: 100%; object-fit: cover; }
+  // Image avec légende : l'image prend la hauteur restante, la légende
+  // reste dessous (sinon `height: 100%` la pousse sur le titre suivant).
+  figure { display: flex; flex-direction: column; gap: 6px; margin: 0; }
+  figure img { flex: 1 1 auto; min-height: 0; height: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -13,5 +13,10 @@
     {{- partial "icon.html" (dict "name" "chain" "class" "is-idle") -}}
     {{- partial "icon.html" (dict "name" "checkmark" "class" "is-done") -}}
   </button>
+  {{- /* Site intégré : sur mobile la barre de la feuille est masquée, ce
+         bouton y ouvre le site dans un vrai onglet (caché sur ordinateur). */}}
+  {{- if .Params.frame }}
+  <a class="url-btn url-ext" href="{{ $url }}" target="_blank" rel="noopener noreferrer" title="{{ i18n "frame_open" }}" aria-label="{{ i18n "frame_open" }}">{{ partial "icon.html" "open-outline" }}</a>
+  {{- end }}
   {{ partial "lang-switch.html" . }}
 </div>

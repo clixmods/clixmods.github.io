@@ -1,0 +1,60 @@
+// ─────────────────────────────────────────────────────────
+// Écrans tactiles (téléphone, tablette) : zones de toucher d'au moins
+// 40–44 px. Rien ne change à la souris : tout est sous `pointer: coarse`.
+// ─────────────────────────────────────────────────────────
+@media (pointer: coarse) {
+  // Barre d'adresse (tiroir, barre mobile, barre latérale sur tablette)
+  .urlbar { height: 44px; }
+  .url-btn { width: 36px; height: 36px; border-radius: 9px; .ico { width: 15px; height: 15px; } }
+  .lang-btn { height: 36px; min-width: 40px; font-size: 12px; }
+  .m-bar .icon-btn { width: 44px; height: 44px; }
+
+  // Barre latérale / tiroir
+  .icon-btn { width: 40px; height: 40px; }
+  // En haut de la barre latérale, le nom doit rester lisible : on gagne
+  // en hauteur seulement.
+  .side-top .icon-btn { width: 28px; height: 40px; }
+  .nav-btns .icon-btn { width: 24px; height: 40px; }
+  .sp { width: 44px; height: 44px; }
+  .m-switch .sp { width: auto; height: 40px; }
+  .space-tip-close { min-height: 40px; padding-inline: 16px; }
+
+  // Témoignages
+  .testi-nav { width: 44px; height: 44px; }
+  .testi-dot { width: 28px; height: 28px; }
+
+  // Fenêtres
+  .skill-modal-close { width: 44px; height: 44px; top: 8px; right: 8px; }
+  .lightbox-close {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    top: max(6px, env(safe-area-inset-top, 0px));
+    right: max(8px, env(safe-area-inset-right, 0px));
+  }
+
+  // Puces de filtre et pied de page
+  [data-filter-bar] .chip { min-height: 40px; }
+  .footer .social-link { width: 44px; height: 44px; }
+
+  // Liens texte courts (« Voir plus », « ← Tous les projets »…) : la zone
+  // de toucher déborde autour du texte sans rien déplacer.
+  .more,
+  .tech-more,
+  .testi-more,
+  .proj-back,
+  .proj-gallery-more,
+  .filter-adv-toggle,
+  .filter-reset {
+    position: relative;
+    &::after {
+      content: "";
+      position: absolute;
+      inset: -12px -6px;
+    }
+  }
+
+  // Pas de touche Échap sur un téléphone
+  .palette-field kbd { display: none; }
+}
