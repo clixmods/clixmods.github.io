@@ -229,5 +229,21 @@
     "color": "#8E8E8E",
     "displayedInPortfolio": true,
     "category": "game_engine"
+  },
+  {
+    "key": "fw_tauri",
+    "experience": 0.1,
+    "iconPath": "/images/technologies/Tauri.svg",
+    "color": "#24C8DB",
+    "displayedInPortfolio": false,
+    "category": "frontend"
+  },
+  {
+    "key": "fw_electron",
+    "experience": 0.1,
+    "iconPath": "/images/technologies/Electron.svg",
+    "color": "#47848F",
+    "displayedInPortfolio": false,
+    "category": "frontend"
   }
 ]
