@@ -138,6 +138,7 @@
   }
 }
 
+.url-ext { display: none; }
 .lang { position: relative; flex: none; }
 .lang-btn {
   height: 26px;
@@ -833,10 +834,23 @@ html[data-kind="frame"] {
       span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     }
   }
-  .sheet-wrap { padding-block: 8px; }
-  .sheet { min-height: 0; view-transition-name: sheet; }
-  // Site intégré : la feuille occupe la hauteur restante sous les barres mobiles.
-  html[data-kind="frame"] .sheet { height: calc(100dvh - 118px - env(safe-area-inset-top, 0px)); }
+  // La feuille occupe au moins la hauteur restante sous les barres mobiles :
+  // une page courte (CV, page vide) ne flotte plus au milieu du cadre.
+  .sheet-wrap {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-block: 8px max(8px, env(safe-area-inset-bottom, 0px));
+  }
+  .sheet { flex: 1 0 auto; min-height: 0; view-transition-name: sheet; }
+  // Site intégré : la feuille prend exactement la hauteur restante.
+  html[data-kind="frame"] {
+    .sheet-wrap { height: 100vh; height: 100dvh; }
+    .sheet { flex: 1 1 0; height: auto; }
+  }
+  // Ouvrir le site intégré ailleurs (la barre de la feuille est masquée)
+  .m-bar .url-ext { display: grid; margin-left: 4px; }
   .sheet-bar { display: none; }
   .sheet-body { padding-top: 28px; }
   .page { gap: 48px; }
