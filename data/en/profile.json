@@ -33,12 +33,12 @@
   "details": {
     "formation": "BUT 3 IAMSI - IUT Montpellier-Sète",
     "speciality": "C#, Unity, Blazor, FastEndpoint development",
-    "experience": "2.5 years"
+    "experience": "3 years"
   },
   "about": {
     "intro": "From concept to deployment, I build polished applications and experiences, caring as much about architecture as about how it feels to use.",
     "highlights": [
-      { "icon": "💼", "text": "2.5 years of professional experience in C# / .NET" },
+      { "icon": "💼", "text": "3 years of professional experience in C# / .NET" },
       { "icon": "🎮", "text": "Contributor to Terra Memoria, a commercial game shipped on PC & consoles" },
       { "icon": "🛠️", "text": "Self-taught modding: 1M+ cumulative downloads on Steam (Call of Duty: Black Ops III)" },
       { "icon": "🚀", "text": "Full-stack developer on a permanent contract at Prodilys" }
