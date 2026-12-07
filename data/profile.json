@@ -33,12 +33,12 @@
     "details": {
       "formation": "BUT 3 IAMSI - IUT Montpellier-Sète (Diplômé)",
       "speciality": "Développement C#, Unity, Blazor, FastEndpoint",
-      "experience": "2,5 ans"
+      "experience": "3 ans"
     },
     "about": {
       "intro": "De la conception au déploiement, je conçois des applications et des expériences soignées, avec autant d'attention pour l'architecture que pour le ressenti utilisateur.",
       "highlights": [
-        { "icon": "💼", "text": "2,5 ans d'expérience professionnelle en C# / .NET" },
+        { "icon": "💼", "text": "3 ans d'expérience professionnelle en C# / .NET" },
         { "icon": "🎮", "text": "Contribution à Terra Memoria, jeu commercial publié sur PC & consoles" },
         { "icon": "🛠️", "text": "Modding autodidacte : +1 million de téléchargements cumulés sur Steam (Call of Duty: Black Ops III)" },
         { "icon": "🚀", "text": "Développeur full-stack en CDI chez Prodilys" }
