@@ -22,11 +22,11 @@
       "github": "https://github.com/clixmods",
       "discord": "clixmods",
       "location": "Montpellier",
-      "status": "En CDI chez Prodilys"
+      "status": "En CDI"
     },
     "availability": {
       "status": "employed",
-      "message": "Développeur full-stack en CDI chez Prodilys",
+      "message": "Développeur full-stack en CDI",
       "available": false,
       "nextAvailable": ""
     },
@@ -41,7 +41,7 @@
         { "icon": "💼", "text": "2,5 ans d'expérience professionnelle en C# / .NET" },
         { "icon": "🎮", "text": "Contribution à Terra Memoria, jeu commercial publié sur PC & consoles" },
         { "icon": "🛠️", "text": "Modding autodidacte : +1 million de téléchargements cumulés sur Steam (Call of Duty: Black Ops III)" },
-        { "icon": "🚀", "text": "Développeur full-stack en CDI chez Prodilys" }
+        { "icon": "🚀", "text": "Développeur full-stack en CDI" }
       ]
     }
 

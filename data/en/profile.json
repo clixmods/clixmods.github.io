@@ -22,11 +22,11 @@
     "github": "https://github.com/clixmods",
     "discord": "clixmods",
     "location": "Montpellier",
-    "status": "Permanent full-stack developer at Prodilys"
+    "status": "Permanent full-stack developer"
   },
   "availability": {
     "status": "employed",
-    "message": "Full-stack developer on a permanent contract at Prodilys",
+    "message": "Full-stack developer on a permanent contract",
     "available": false,
     "nextAvailable": ""
   },
@@ -41,7 +41,7 @@
       { "icon": "💼", "text": "2.5 years of professional experience in C# / .NET" },
       { "icon": "🎮", "text": "Contributor to Terra Memoria, a commercial game shipped on PC & consoles" },
       { "icon": "🛠️", "text": "Self-taught modding: 1M+ cumulative downloads on Steam (Call of Duty: Black Ops III)" },
-      { "icon": "🚀", "text": "Full-stack developer on a permanent contract at Prodilys" }
+      { "icon": "🚀", "text": "Full-stack developer on a permanent contract" }
     ]
   }
 }
