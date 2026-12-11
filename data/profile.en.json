@@ -19,11 +19,11 @@
     "linkedin": "linkedin.com/in/clixmods",
     "github": "https://github.com/clixmods",
     "location": "Montpellier",
-    "status": "Permanent full-stack developer at Prodilys"
+    "status": "Permanent full-stack developer"
   },
   "availability": {
     "status": "employed",
-    "message": "Full-stack developer on a permanent contract at Prodilys",
+    "message": "Full-stack developer on a permanent contract",
     "available": false,
     "nextAvailable": ""
   },
